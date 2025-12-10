@@ -1,0 +1,36 @@
+# Ignore system clutter
+.bash_history
+.bashrc
+.profile
+.python_history
+.lesshst
+.viminfo
+.wget-hsts
+
+# Editor directories
+.vscode/
+.idea/
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# OS/user dirs
+.cache/
+.local/
+
+# ---------------------------------------
+# Ignore everything by default
+# ---------------------------------------
+*
+
+# ---------------------------------------
+# EXCEPTIONS: RDX tracks only reports + readme
+# ---------------------------------------
+!REPO_REPORTS/
+!ROOT_REPO_RECON/
+!readme.md
+!.gitignore
